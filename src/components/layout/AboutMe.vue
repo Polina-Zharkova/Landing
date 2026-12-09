@@ -72,7 +72,7 @@
 }
 
 .about__right {
-    max-width: 800px;
+    max-width: 799px;
     margin-left: 80px;
 }
 .about__star-list-unicode {
