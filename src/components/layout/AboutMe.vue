@@ -63,6 +63,12 @@
     margin: 0;
     line-height: 1; 
     white-space: nowrap; 
+    text-shadow:  
+    -2px -2px 0 @white,
+    2px -2px 0 @white,
+    -2px  2px 0 @white,
+    2px  2px 0 @white,
+    0 0 15px rgba(255, 255, 255, 0.8); 
 }
 
 .about__right {
