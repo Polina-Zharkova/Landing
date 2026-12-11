@@ -1,8 +1,8 @@
 <template>
 <div class="home-page">
     <AboutMe />
-    <Portfolio />
     <Services />
+    <Portfolio />
 </div>
 </template>
 

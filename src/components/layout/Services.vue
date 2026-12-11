@@ -22,7 +22,9 @@
                 </div>
             </div>
         </div>
+       
     </div>
+
 </template>
 <script setup></script>
 <style lang="less">
@@ -118,6 +120,7 @@
     text-transform: uppercase;
     text-shadow: 0 0 8px @pink;
 }
+
 @media (max-width: 768px) {
     .services {
         padding: 15px;
