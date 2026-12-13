@@ -21,6 +21,9 @@
                     <span class="services__value">800 ₽</span> 
                 </div>
             </div>
+            <div class="services__btn">
+                    <a href="https://t.me/vz_ya_ya" target="_blank" class="services__btn-btn"> Записаться на маникюр</a>
+            </div>
         </div>
        
     </div>
@@ -34,6 +37,7 @@
     justify-content: center; 
     align-items: center; 
     padding: 20px;    
+    margin: 150px 0;
 }
 
 .services__wrapper {
@@ -53,15 +57,17 @@
     font-family: @font1;
     color: @white;
     text-transform: uppercase;
-    margin-bottom: 40px; 
+    margin-bottom: 50px; 
     font-size: 50px;
-
+    font-weight: 500;
 }
+
 
 .services__price-list {
     display: flex;
     flex-direction: column;
     width: 100%;
+    margin-bottom: 30px;
 }
 
 .services__row {
@@ -97,6 +103,7 @@
 
 .services__item {
     font-family: @font2;
+    font-weight: 400;
     color: @white;
     font-size: 24px;
     transition: transform 0.2s ease;
@@ -120,7 +127,34 @@
     text-transform: uppercase;
     text-shadow: 0 0 8px @pink;
 }
+.services__btn {
+    margin: 30px;
+    border: 2px solid @white;
+    border-radius: 30px;
+    padding: 15px 30px; 
+    transition: all 0.3s ease; 
+    cursor: pointer;
 
+    &:hover {
+        background-color: @pink;
+        border-color: @pink; 
+        color: @black;       
+        
+
+        .services__btn-btn {
+            color: @black; 
+        }
+    }
+}
+
+.services__btn-btn {
+    font-family: @font2;
+    font-size: 25px;
+    color: @white;       
+    text-decoration: none; 
+    display: block;       
+    transition: color 0.3s ease;
+}
 @media (max-width: 768px) {
     .services {
         padding: 15px;

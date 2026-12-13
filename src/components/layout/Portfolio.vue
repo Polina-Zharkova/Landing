@@ -1,24 +1,18 @@
 <template>
     <div class="portfolio">
-        <div class="portfolio__left">
+        <div class="portfolio__container">
+                   <h2 class="portfolio__main-title"> Мои работы</h2>
+                   <span class="portfolio__line"></span>
+        
+        <div class="portfolio__grid">
             <div 
                 v-for="(img, index) in images" 
                 :key="index" 
-                :class="['photo', { 'photo--big': index === 0 }]"
+                class="photo"
             >
                 <img :src="img" alt="Работа мастера">
             </div>
-        </div>
-        <div class="portfolio__right">
-            <div class="portfolio__horizontal-wrapper">
-                <span class="portfolio__line"></span>
-                <h1 class="portfolio__title">
-                    <span>М</span><span>О</span><span>И</span>
-                    <span class="space"></span>
-                    <span>Р</span><span>А</span><span>Б</span><span>О</span><span>Т</span><span>Ы</span>
-                </h1>
-                <span class="portfolio__line"></span>
-            </div>
+        </div> 
         </div>
 
     </div>
@@ -31,38 +25,67 @@ import nail3 from '@/assets/images/nail6.jpg'
 import nail4 from '@/assets/images/nail8.jpg'
 import nail5 from '@/assets/images/nail9.jpg'
 import nail6 from '@/assets/images/nail1.jpg'
-import nail7 from '@/assets/images/nail2.jpg'
-const images = [nail1, nail2, nail3, nail4, nail5, nail6, nail7]
+
+const images = [nail1, nail2, nail3, nail4, nail5, nail6]
 </script>
 
 <style lang="less">
 .portfolio {
     display: flex;
+    flex-direction: column; 
+    justify-content: center; 
     align-items: center; 
-    justify-content: space-between; 
-    gap: 50px; 
-    padding: 50px;
-    margin: 80px 0;
-    min-height: 100vh; 
+    padding: 80px 20px;
     box-sizing: border-box;
+    min-height: 100vh;
+    margin: 150px 0;
+}
+.portfolio__container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+.portfolio__main-title {
+    font-family: @font1; 
+    font-size: 56px;
+    font-weight: 400;
+    text-transform: uppercase;
+    color: @black;
+    text-align: center; 
+    margin: 0 0 40px 0; 
+    padding: 0; 
+    text-shadow:  
+    -2px -2px 0 @white,
+    2px -2px 0 @white,
+    -2px  2px 0 @white,
+    2px  2px 0 @white,
+    0 0 15px rgba(255, 255, 255, 0.8); 
 }
 
-.portfolio__left {
+.portfolio__line {
+    display: block;
+    height: 1px;        
+    width: 600px;       
+    background-color: @black; 
+    flex-shrink: 0;
+    margin: 0 0 40px 0; 
+}
+.portfolio__grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    grid-template-rows: repeat(3, 200px); 
-    gap: 12px; 
-    width: 100%; 
-    margin-left: 150px; 
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    width: 100%;
+    box-sizing: border-box; 
+    padding: 40px 90px;
 }
 
 .photo {
-    border-radius: 16px;
+    border-radius: 24px; 
     overflow: hidden;
+    height: 300px; 
     background-color: @white; 
-        box-shadow:         
-        0 0 10px rgba(252, 42, 199, 1),  
-        0 0 20px rgba(252, 42, 199, 0.8); 
+     box-shadow: 10px 10px 0 0 @white;
 }
 
 .photo img {
@@ -70,142 +93,41 @@ const images = [nail1, nail2, nail3, nail4, nail5, nail6, nail7]
     height: 100%;
     object-fit: cover; 
     display: block;
-    transition: transform 0.3s ease;
-
+    transition: transform 0.6s ease;
 }
 
 .photo:hover img {
-    transform: scale(1.05); 
-}
-
-.photo--big {
-    grid-column: span 2;
-    grid-row: span 3;
-}
-
-
-.portfolio__right {
-    display: flex;
-    justify-content: flex-end; 
-    padding-right: 65px;
-    align-items: center;
-    width: 50%; 
-}
-
-.portfolio__horizontal-wrapper {
-    display: flex;
-    flex-direction: row; 
-    align-items: center; 
-    gap: 30px;           
-}
-
-.portfolio__line {
-    display: block;
-    width: 1px;        
-    height: 600px;     
-    background-color: @black; 
-    flex-shrink: 0; 
-}
-
-.portfolio__title {
-    font-family: @font1; 
-    font-size: 55px; 
-    text-transform: uppercase;
-    color: @black;
-    margin: 0;
-    line-height: 1.1; 
-    
-    display: flex;
-    flex-direction: row; 
-    flex-wrap: wrap;     
-    justify-content: center;
-    width: 1.1em;        
-    text-align: center;
-
-    text-shadow:  
-        -2px -2px 0 #fff,
-         2px -2px 0 #fff,
-        -2px  2px 0 #fff,
-         2px  2px 0 #fff,
-         0 0 15px rgba(255, 255, 255, 0.8); 
-}
-
-.portfolio__title span {
-    display: block;
-    width: 100%;
-}
-
-.portfolio__title .space {
-    height: 0.5em; 
+    transform: scale(1.25); 
 }
 
 
 @media (max-width: 900px) {
-     .portfolio {
-        flex-direction: column;
-        align-items: center; 
-        justify-content: flex-start; 
-        padding: 30px 15px 10px 15px;
-        min-height: auto; 
-        gap: 30px; 
+    .portfolio {
+        padding: 60px 15px;
     }
     
-    .portfolio__right {
-        order: -1; 
-        width: 100%;
-        padding-right: 0;
-        justify-content: center;
+    .portfolio__main-title {
+        font-size: 40px;
+        margin-bottom: 30px;
     }
 
-    .portfolio__left {
-        order: 1; 
-        width: 100%;
-        margin-left: 0;
-        margin-bottom: 0; 
+    .portfolio__grid {
         grid-template-columns: repeat(2, 1fr); 
-        grid-template-rows: auto; 
-        gap: 10px;
-    }
-
-    .photo--big {
-        grid-column: span 1; 
-        grid-row: span 1;
-        height: 200px; 
-    }
-
-    .photo {
-        height: 150px; 
-    }
-
-    .portfolio__horizontal-wrapper {
-        flex-direction: column; 
-        gap: 15px;
-    }
-
-    .portfolio__line {
-        height: 1px; 
-        width: 60px;  
+        gap: 16px;
     }
     
-    .portfolio__title {
-        font-size: 32px;
-        text-align: center;
-        
-        display: block; 
-        width: auto;  
-        
+    .photo {
+        height: 220px;
+    }
+}
 
-        span {
-            display: inline; 
-            width: auto;
-        }
-        
-
-        .space {
-            display: inline-block; 
-            width: 20px;           
-            height: auto;          
-        }
+@media (max-width: 600px) {
+    .portfolio__grid {
+        grid-template-columns: 1fr; 
+    }
+    
+    .photo {
+        height: 300px; 
     }
 }
 </style>

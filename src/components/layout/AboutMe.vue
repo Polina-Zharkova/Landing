@@ -13,7 +13,7 @@
                 <li><span class="star">✦</span> Меня зовут Вера и я начинающий мастер маникюра</li>
                 <li><span class="star">✦</span> Работаю в центре Тюмени</li>
                 <li><span class="star">✦</span> Только качественные материалы и инструменты</li>
-                <li><span class="star">✦</span> В каждую работу я стараюсь вкладываться по максимуму. С вами я точно найду общую атмосферу!</li>
+                <li><span class="star">✦</span> В каждую работу я стараюсь вкладываться по максимуму. Создам уютную атмосферу и комфорт для вас!</li>
             </ul>
         </div>
     </div>
@@ -27,6 +27,8 @@
     padding: 50px;
     min-height: 100vh; 
     box-sizing: border-box;
+    background-color: @pink;
+    margin: 150px 0;
 }
 
 
@@ -84,8 +86,8 @@
         margin-bottom: 15px;
         font-family: @font2;
         font-size: 24px;
-        font-weight: 500;
-        line-height: 1.5;
+        font-weight: 400;
+        line-height: 1.6;
         color: @black;
         display: flex;       
         align-items: flex-start;
