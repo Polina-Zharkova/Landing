@@ -22,7 +22,7 @@
                 </div>
             </div>
             <div class="services__btn">
-                    <a href="https://t.me/vz_ya_ya" target="_blank" class="services__btn-btn"> Записаться на маникюр</a>
+                    <a href="https://t.me/vz_ya_ya" target="_blank" class="services__btn-btn"> Записаться </a>
             </div>
         </div>
        
@@ -46,7 +46,7 @@
     padding: 50px;
     align-items: center;    
     width: 100%;
-    max-width: 1000px;
+    max-width: 1060px;
     border-radius: 20px; 
     background-color: @black;
     border: 3px solid @black; 
