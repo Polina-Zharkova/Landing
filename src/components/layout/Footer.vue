@@ -3,7 +3,7 @@
     <div class="footer-container">
       
       <div class="footer-identity">
-        <a href="https://t.me/vz_ya_ya" class="logo">Жаркова Вера</a>
+        <a href="https://t.me/vz_ya_ya" class="logo">Nail-мастер Вера</a>
         <p class="master-subtitle">Мастер маникюра. Тюмень</p>
       </div>
 
@@ -21,7 +21,7 @@
   <p class="cta-text">С любовью к вашим ногтям 💬</p>
   <p class="copy">
     &copy; {{ currentYear }} Все права защищены<br>
-    <span class="dev-credit">Разработка сайта — <a href="https://t.me/Polina_Zhar" target="_blank">Мичкова Полина</a></span>
+    <span class="dev-credit">Разработка сайта — <a href="https://t.me/Polina_Zhar" target="_blank">Полина М.</a></span>
   </p>
 </div>
 

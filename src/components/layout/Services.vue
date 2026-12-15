@@ -37,7 +37,7 @@
     justify-content: center; 
     align-items: center; 
     padding: 20px;    
-    margin: 150px 0;
+    margin-bottom: 150px;
 }
 
 .services__wrapper {

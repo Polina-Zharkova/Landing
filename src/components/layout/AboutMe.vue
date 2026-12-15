@@ -1,26 +1,50 @@
 <template>
   <div class="about">
-    <div class="about__left">
-      <div class="about__vertical-wrapper">
-        <span class="about__line"></span>
-        
-        <h1 class="about__title">
-          <span>О</span><span>Б</span><span>О</span>
-          <span class="space"></span>
-          <span>М</span><span>Н</span><span>Е</span>
-        </h1>
-        
-        <span class="about__line"></span>
+    <div class="about__container">
+      <div class="about__hero-card">
+        <span class="about__icon">👩‍🎨</span>
+        <h3 class="about__hero-title">Привет, я Вера</h3>
+        <p class="about__hero-info">
+          Мастер маникюра в Тюмени. Работаю только качественными материалами и инструментами, создаю уютную атмосферу и вкладываюсь в каждый ноготь по максимуму. 
+          Приходи за настроением, уходи с идеальными ногтями
+        </p>
       </div>
-    </div>
 
-    <div class="about__right">
-      <ul class="about__star-list-unicode">
-        <li><span class="star">✦</span> Меня зовут Вера и я начинающий мастер маникюра</li>
-        <li><span class="star">✦</span> Работаю в центре Тюмени</li>
-        <li><span class="star">✦</span> Только качественные материалы и инструменты</li>
-        <li><span class="star">✦</span> В каждую работу я стараюсь вкладываться по максимуму. Создам уютную атмосферу и комфорт для вас!</li>
-      </ul>
+
+      <div class="about__grid">
+        <div class="about__card">
+          <span class="about__icon">💅</span>
+          <h3 class="about__title">Материалы</h3>
+          <p class="about__info">
+            Только проверенные бренды, которые держатся 3-4 недели
+          </p>
+        </div>
+
+        <div class="about__card">
+          <span class="about__icon">🧴</span>
+          <h3 class="about__title">Стерильность</h3>
+          <p class="about__info">
+            100% обработка инструмента. Крафт-пакет вскрываю при тебе
+          </p>
+        </div>
+
+        <div class="about__card">
+          <span class="about__icon">☕</span>
+          <h3 class="about__title">Атмосфера</h3>
+          <p class="about__info">
+            Пока город спешит — ты отдыхаешь. Музыка, забота о себе, идеальные ногти
+          </p>
+        </div>
+
+        <div class="about__card">
+          <span class="about__icon">📍</span>
+          <h3 class="about__title">Локация</h3>
+          <p class="about__info">
+            Центр Тюмени, 5 минут от остановки. Удобно добраться из любой точки
+          </p>
+        </div>
+      </div>
+
     </div>
   </div>
 </template>
@@ -31,169 +55,133 @@
 
 <style lang="less">
 .about {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 50px;
-  padding: 50px;
-  min-height: 100vh;
+  width: 100%;
+  padding: 60px 20px;
   box-sizing: border-box;
-  background-color: @pink;
-  margin: 150px 0;
 }
 
-.about__left {
+.about__container {
+  max-width: 1200px;
+  margin: 150px auto;
   display: flex;
-  justify-content: center;
-  align-items: center;
-  width: auto; 
-  min-height: 500px;
-  margin-left: 30px;
+  flex-direction: column;
+  gap: 24px;
 }
 
-.about__vertical-wrapper {
-  display: flex;
-  flex-direction: row; 
-  align-items: center;
-  gap: 25px;
-}
-
-.about__line {
-  display: block;
-  width: 1px; 
-  height: 400px; 
+.about__hero-card {
   background-color: @black;
-  flex-shrink: 0;
+  color: @white;
+  border-radius: 28px;
+  padding: 36px 40px;
+  box-sizing: border-box;
 }
 
-.about__title {
+.about__hero-title {
   font-family: @font1;
-  font-size: 56px;
-  font-weight: 400;
+  font-size: 28px;
+  font-weight: 700;
   text-transform: uppercase;
-  color: @black; 
-  margin: 0;
-
-
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  justify-content: center;
-  width: 1.1em;
-  text-align: center;
-  line-height: 1.1;
-
-
-  text-shadow: 4px 4px 0 @white;
+  color: @pink; 
+  margin: 14px 0 12px;
 }
 
-.about__title span {
-  display: block;
+.about__hero-info {
+  font-family: @font2;
+  font-size: 16px;
+  line-height: 1.55;
+  color: @white;
+  margin: 0;
+}
+
+
+.about__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
   width: 100%;
 }
 
 
-.about__title .space {
-  height: 0.5em;
+.about__card {
+  background-color: @white;
+  border: 2px solid @black;
+  border-radius: 24px;
+  box-shadow: 6px 6px 0 @black; 
+  padding: 28px 32px;
+  box-sizing: border-box;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
-.about__right {
-  max-width: 799px;
-  margin-left: 80px;
+.about__card:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 9px 9px 0 #ec0378;
 }
 
-.about__star-list-unicode {
-  list-style: none;
-  padding: 0;
+.about__icon {
+  display: inline-block;
+  font-size: 40px;
+  line-height: 1;
+  margin-bottom: 14px;
+}
+
+.about__title {
+  font-family: @font1;
+  text-transform: uppercase;
+  color: @black;
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 10px;
+}
+
+.about__info {
+  font-family: @font2;
+  color: #555252;
+  font-size: 15px;
+  line-height: 1.5;
   margin: 0;
-
-  li {
-    margin-bottom: 15px;
-    font-family: @font2;
-    font-size: 24px;
-    font-weight: 400;
-    line-height: 1.6;
-    color: @black;
-    display: flex;
-    align-items: flex-start;
-  }
-
-  .star {
-    color: @black;
-    font-size: 30px;
-    margin-right: 12px;
-    line-height: 1;
-    text-shadow:
-      0 0 10px rgba(252, 42, 199, 1),
-      0 0 20px rgba(252, 42, 199, 0.8),
-      0 0 40px rgba(252, 42, 199, 0.6);
-  }
 }
 
 
 @media (max-width: 900px) {
   .about {
-    flex-direction: column;
-    align-items: center;
-    justify-content: flex-start;
-    padding: 30px 15px 10px 15px;
-    min-height: auto;
-    gap: 30px;
-    margin: 60px 0;
+    padding: 40px 16px;
   }
 
-  .about__left {
-    width: 100%;
-    min-height: auto;
-    margin-left: 0;
+  .about__hero-card {
+    padding: 28px 24px;
+    border-radius: 22px;
   }
 
-  .about__vertical-wrapper {
-    flex-direction: column; 
-    gap: 15px;
+  .about__hero-title {
+    font-size: 22px;
   }
 
-  .about__line {
-    height: 1px;
-    width: 60px;
+  .about__hero-info {
+    font-size: 14px;
+  }
+
+  .about__grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .about__card {
+    padding: 22px 20px;
+    border-radius: 20px;
+    box-shadow: 4px 4px 0 @black;
+  }
+
+  .about__icon {
+    font-size: 32px;
+    margin-bottom: 10px;
   }
 
   .about__title {
-    font-size: 32px;
-
-    display: block;
-    width: auto;
-
-    span {
-      display: inline;
-      width: auto;
-    }
-
-    .space {
-      display: inline-block;
-      width: 15px;
-      height: auto;
-    }
+    font-size: 19px;
   }
 
-  .about__right {
-    width: 100%;
-    max-width: 100%;
-    margin-left: 0;
-  }
-
-  .about__star-list-unicode {
-    li {
-      font-size: 16px;
-      line-height: 1.4;
-      margin-bottom: 15px;
-    }
-
-    .star {
-      font-size: 18px;
-      margin-right: 10px;
-      margin-top: 3px;
-    }
+  .about__info {
+    font-size: 14px;
   }
 }
 </style>

@@ -5,9 +5,8 @@
       <div class="hero__content">
         <span class="hero__badge">· Тюмень </span>
 
-        <h1 class="hero__title">
-          ЖАРКОВА<br>ВЕРА
-        </h1>
+        <h1 class="hero__title">Nail-мастер</h1>
+          <h2 class="hero__title-name">ВЕРА</h2>
 
         <div class="hero__signature">
           <span class="hero__signature-star">✦</span>
@@ -26,7 +25,7 @@
       </div>
 
       <div class="hero__photo">
-        <img :src="heroPhoto" alt="Жаркова Вера — мастер маникюра" />
+        <img :src="heroPhoto" alt="Вера — мастер маникюра" />
       </div>
 
     </div>
@@ -48,11 +47,11 @@ import heroPhoto from '@/assets/images/nail11.jpg'
 
 .hero__container {
   width: 100%;
-  max-width: 1200px;
+  max-width: 1185px;
   margin: 0 auto;
   display: grid;
   grid-template-columns: 1.1fr 0.9fr;
-  gap: 70px;
+  gap: 50px;
   align-items: center;
 }
 
@@ -85,6 +84,17 @@ import heroPhoto from '@/assets/images/nail11.jpg'
   color: @white;
   margin: 0 0 24px 0;
   text-shadow: 4px 4px 0 @black;
+}
+.hero__title-name {
+  font-family: @font1;
+  font-size: clamp(44px, 7vw, 96px);
+  font-weight: 800;
+  text-transform: uppercase;
+  line-height: 0.9;
+  letter-spacing: -2px;
+  color: @black;
+  margin: 0 0 24px 0;
+  text-shadow: 4px 4px 0 @white;
 }
 
 .hero__signature {
