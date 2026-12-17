@@ -7,11 +7,12 @@ import Components from 'unplugin-vue-components/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: '/Landing/',
   plugins: [
     vue(),
     vueDevTools(),
-     Components({
-       }),
+    Components({
+    }),
   ],
   resolve: {
     alias: {
